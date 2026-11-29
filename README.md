@@ -57,9 +57,9 @@ Compare the original, opened, and closed images.
 
 ## Developed By
 
-**Name:** Mukeshkumar V
+**Name:** MAHA VISHNU S
 
-**Register No:** 212225230193
+**Register No:** 212225220059
 
 ## Program
 
